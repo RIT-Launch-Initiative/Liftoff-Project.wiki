@@ -7,5 +7,5 @@ Topics Covered:
 0. C and C++ Programming Basics
 1. Memory and Bits
 2. Intro to Embedded Systems (Entering the Danger Zone)
-3. Networking
-4. Schedulers
+3. Schedulers
+4. Networking
